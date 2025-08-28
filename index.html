@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tripora | Explore World Heritage Sites</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <a href="#home" class="logo">
+        <h3>Tripora</h3>
+      </a>
+      <div class="menu-toggle" id="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav id="nav">
+        <ul> 
+          <li><a href="#home">Home</a></li>
+          <li><a href="#guide">Travel Guide</a></li>
+          <li><a href="#famous">Destinations</a></li>
+          <li><a href="#booking">Booking</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <a href="#booking" class="btn mobile-btn">Book Now</a>
+        </ul>
+      </nav>
+      <a href="#booking" class="btn desktop-btn">Book Now</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h2>Discover World Heritage Sites</h2>
+        <p>
+          Ensuring that the world heritage sites sustain their outstanding
+          universal value is an increasingly challenging mission.
+        </p>
+
+        <div class="destination-buttons">
+          <button class="destination-btn">Paris, France</button>
+          <button class="destination-btn">Kyoto, Japan</button>
+          <button class="destination-btn">Rome, Italy</button>
+          <button class="destination-btn">New York, USA</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel Guide -->
+    <section id="guide">
+      <div class="container">
+        <h2>Travel Guide</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="card-badge">Popular</div>
+            <img
+              src="/images/Travel Guide img-1.jpg"
+              alt="Adventure"
+            />
+            <div class="card-content">
+              <h3>Adventure Trips</h3>
+              <p>
+                Discover hidden gems and exciting adventures with our detailed
+                travel guides.
+              </p>
+              <a href="#">Explore more <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="/images/Travel Guide img-2.jpg"
+              alt="Culture"
+            />
+            <div class="card-content">
+              <h3>Culture & Heritage</h3>
+              <p>
+                Immerse yourself in rich cultures and world heritage
+                destinations.
+              </p>
+              <a href="#">Explore more <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-badge">New</div>
+            <img
+              src="/images/Travel Guide img-3.jpg"
+              alt="Tips"
+            />
+            <div class="card-content">
+              <h3>Travel Tips</h3>
+              <p>
+                Get expert advice, hacks, and tips to make your journey
+                unforgettable.
+              </p>
+              <a href="#">Explore more <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     <!-- Famous Places -->
+    <section id="famous">
+      <div class="container">
+        <h2>Featured Destinations</h2>
+        <div class="cards">
+          <div class="card place-card">
+            <div class="card-badge">Popular</div>
+            <img src="/images/Destinations img-1.jpg" alt="Maldives" />
+            <div class="place-info">
+              <h3>Maldives</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.5 (128 reviews)</span>
+              </div>
+              <p>Experience paradise with crystal clear waters and white sandy beaches. Perfect for honeymooners and luxury travelers.</p>
+              <a href="#booking" class="btn">Explore</a>
+            </div>
+          </div>
+          
+          <div class="card place-card">
+            <div class="card-badge">Trending</div>
+            <img src="/images/Destinations img-2.jpg" alt="Paris" />
+            <div class="place-info">
+              <h3>Paris</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>4.8 (245 reviews)</span>
+              </div>
+              <p>The city of love, lights, and timeless heritage. Explore world-class museums, cuisine, and architecture.</p>
+              <a href="#booking" class="btn">Explore</a>
+            </div>
+          </div>
+          
+          <div class="card place-card">
+            <div class="card-badge">New</div>
+            <img src="/images/Destinations img-3.jpg" alt="New York" />
+            <div class="place-info">
+              <h3>New York</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>4.2 (312 reviews)</span>
+              </div>
+              <p>The city that never sleeps with endless attractions to explore. From Broadway to Central Park, adventure awaits.</p>
+              <a href="#booking" class="btn">Explore</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2>Book Your Trip</h2>
+        <div class="booking-content">
+          <div class="booking-form">
+            <h3>Plan Your Journey</h3>
+            <form>
+              <div class="form-group">
+                <label for="destination">Destination</label>
+                <select id="destination" required>
+                  <option value="">Select a destination</option>
+                  <option value="maldives">Maldives</option>
+                  <option value="paris">Paris, France</option>
+                  <option value="newyork">New York, USA</option>
+                  <option value="rome">Rome, Italy</option>
+                  <option value="kyoto">Kyoto, Japan</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="check-in">Check-in Date</label>
+                <input type="date" id="check-in" required />
+              </div>
+              <div class="form-group">
+                <label for="check-out">Check-out Date</label>
+                <input type="date" id="check-out" required />
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input
+                  type="number"
+                  id="guests"
+                  min="1"
+                  max="10"
+                  value="1"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn">Check Availability</button>
+            </form>
+          </div>
+          <div class="booking-features">
+            <h3>Why Book With Us?</h3>
+            <div class="feature">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <h4>Best Price Guarantee</h4>
+                <p>
+                  We guarantee the best rates for all heritage destinations.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <i class="fas fa-headset"></i>
+              <div>
+                <h4>24/7 Support</h4>
+                <p>
+                  Our travel experts are available round the clock to assist
+                  you.
+                </p>
+              </div>
+            </div>
+            <div class="feature">
+              <i class="fas fa-star"></i>
+              <div>
+                <h4>Expert Guides</h4>
+                <p>
+                  Experience heritage sites with our certified expert guides.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container">
+        <h2>Stay Updated</h2>
+        <p>
+          Subscribe to our newsletter for the latest travel updates and
+          exclusive offers.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="5" placeholder="Your Message"></textarea>
+          <button type="submit">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Tripora</h3>
+            <p>
+              Discover the world's most beautiful heritage sites with our expert
+              guides and travel resources.
+            </p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/wizz.cabdalea?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://x.com/apdulahihu34594?s=21"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/zekovic__?igsh=cHdwMm93OGhwZ21o&utm_source=qr"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.tiktok.com/@zekovic25?is_from_webapp=1&sender_device=pc"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#guide">Travel Guide</a></li>
+              <li><a href="#famous">Destinations</a></li>
+              <li><a href="#booking">Booking</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Travel Street,
+                Wanderlust City
+              </li>
+              <li><i class="fas fa-phone"></i> +252 0619157381</li>
+              <li><i class="fas fa-envelope"></i> info@tripora.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2025 Tripora | Developed by Abdalle | All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="/js/index.js"></script>
+  </body>
+</html>
