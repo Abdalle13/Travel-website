@@ -172,7 +172,7 @@ nav ul li a.active {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('/images/hero.jpg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('/images/hero.webp') no-repeat center center/cover;
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -868,6 +868,22 @@ footer {
     .booking-content {
         grid-template-columns: 1fr;
     }
+
+    .booking-form, .booking-features {
+        padding: 20px;
+    }
+
+    .booking-form h3, .booking-features h3 {
+        font-size: 1.3rem;
+    }
+
+    .booking-form .form-group label, .booking-features .feature h4 {
+        font-size: 1rem;
+    }
+    .booking-form .form-group input, .booking-form .form-group select {
+        font-size: 0.95rem;
+    }
+    
     
     .newsletter-form {
         flex-direction: column;
